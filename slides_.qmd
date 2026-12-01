@@ -82,24 +82,24 @@ revealjs-plugins:
 - **Electronic Warfare (EW)** has been part of military operations since World War I, evolving alongside communications technology
   - Protects aircraft and pilots in contested environments
   - Jamming can disrupt communications and operational effectiveness
-  ([Electronic Warfare, n.d.](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-noauthor_under_nodate))
+  [@noauthor_under_nodate]
 
 - **Modern military drones** increasingly depend on reliable radio-frequency (RF) links
   - Vulnerable to jamming and signal interference
-  ([vgi_admin, 2025](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-vgi_admin_drones_2025))
+  [@vgi_admin_drones_2025]
 
 - **Machine learning applications in wireless security**
-  - [Jere et al., 2024](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-10352089) combined supervised learning and Bayesian network inference
-  - Demonstrated near-real-time jamming detection and classification
-  ([Jere et al., 2024](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-10352089))
+  - Combines supervised learning and Bayesian network inference [@10352089]
+  - Demonstrates near-real-time jamming detection and classification
+  [@10352089]
 
 ## Dataset: RadioML 2018.01A
 
 - Created by DeepSig Inc.; accessed through Kaggle
-  ([Deepsig, 2018](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-pinxau1000-Deepsig-2018))
+  [@pinxau1000-Deepsig-2018]
 
 - Simulated RF signals across different modulation types and noise levels
-  ([O'Shea et al., 2018](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-OShea2018))
+  [@OShea2018]
 
 - **Full dataset characteristics:**
   - 2,555,904 signal frames
@@ -111,7 +111,7 @@ revealjs-plugins:
   - Random subsample of N = 5,000 signal frames
 
 - Provides a framework for examining how signal quality changes under varying noise conditions
-  ([O'Shea et al., 2018](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-OShea2018))
+  [@OShea2018]
 
 ## Research Objective
 
@@ -121,17 +121,17 @@ revealjs-plugins:
   - Treat model parameters as probability distributions rather than fixed values
   - Incorporate prior knowledge
   - Allow results to be expressed as probability statements
-  ([Berger, 2000](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-Berger01122000))
+  [@Berger01122000]
 
 - **Bayesian Neural Networks (BNNs):**
   - Provide a framework for addressing overfitting
-    ([Bishop, 1997](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-Bishop1997))
+    [@Bishop1997]
   - Quantify predictive uncertainty, particularly useful with noisy data
-    ([Mullachery et al., 2018](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-DBLP:journals/corr/abs-1801-07710))
+    [@DBLP:journals/corr/abs-1801-07710]
   - Require consideration of scalability with large datasets
-    ([Jospin et al., 2022](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-9756596))
+    [@9756596]
   - Bayesian priors provide a form of regularization comparable to weight decay
-    ([Bishop, 1997](https://jdilena1999.github.io/IDC6940_BayesianNeuralNetworks/#ref-Bishop1997))
+    [@Bishop1997]
 
 ::: 
 
