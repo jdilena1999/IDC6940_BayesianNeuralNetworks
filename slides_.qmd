@@ -243,24 +243,19 @@ revealjs-plugins:
 
 ## How Well Did the Model Predict SNR?
 
-::: {.columns}
-::: {.column width="33%"}
-### Training loss
+::: {.panel-tabset}
 
+
+## Training loss
 ![](images/Training_vs_Validation_Loss_(Negative_Log-Loss).png)
-:::
-::: {.column width="33%"}
-### MAE
 
+## MAE
 ![](images/Training_vs_Validation_MAE.png)
-:::
-::: {.column width="33%"}
-### MSE
 
+## MSE
 ![](images/Training_vs_Validation_MSE.png)
-:::
-:::
 
+:::
 **Training and Validation performance**
 
 - During model training, our model was successful in minimizing our loss function (Negative Log-Loss)
